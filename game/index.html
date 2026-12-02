@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TerraBloom Garden — a tiny gardening game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">TerraBloom Garden</div>
+    <div class="stats">
+      <span class="stat" id="coinsStat" title="Coins">0 coins</span>
+      <span class="stat" id="dayStat" title="Day and season">Day 1 / 28 · Spring</span>
+      <span class="stat" id="weatherStat" title="Today's weather">Sunny</span>
+      <span class="stat" id="goalStat" title="Season goal">Goal 600 coins</span>
+    </div>
+  </header>
+  <div id="calendar" aria-label="Season calendar"></div>
+  <div id="middle">
+    <aside id="sidebar">
+      <section class="panel" id="toolsPanel">
+        <h2>Tools</h2>
+        <div id="tools"></div>
+        <div id="canGauge" title="Watering can capacity"></div>
+      </section>
+      <section class="panel" id="seedsPanel">
+        <h2>Seed pouch</h2>
+        <div id="seeds"></div>
+        <p class="hint">Click a seed to pick it, then click an empty bed plot to plant. Buy more with the + button.</p>
+      </section>
+      <section class="panel" id="harvestPanel">
+        <h2>Harvest basket</h2>
+        <div id="harvest"></div>
+        <div id="earnedLine"></div>
+      </section>
+    </aside>
+    <main id="gardenWrap">
+      <canvas id="garden" width="980" height="560"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="overlay" class="hidden">
+        <div id="overlayCard">
+          <h2 id="overlayTitle"></h2>
+          <p id="overlayText"></p>
+          <button id="againBtn">Play again</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <footer id="bottombar">
+    <span id="message">Welcome to your garden. Pick a seed, plant it, water it, and harvest when it is ripe.</span>
+    <button id="endDayBtn">End Day (Space)</button>
+    <span id="keysHint">1–6 seeds · W water · H harvest · R refill can · Space end day</span>
+  </footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
